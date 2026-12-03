@@ -99,3 +99,9 @@ REVA University, Bengaluru
 ---
 
 *Craft your journey, your way.*
+## Project Overview
+**Way-craft** is a web application repository structured for modular development and version control tracking.
+
+### Recent Updates
+- Configured local Git workflow and verified repository tracking.
+- Added project documentation section.
